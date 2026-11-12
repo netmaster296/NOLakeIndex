@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- NO Lake Index offline harness (.NET 8): NOCustomMaps' real LakeAt vs the BUILT plugin DLL (..\bin\NOLakeIndex.dll,
+       so build the plugin first). NOCustomMaps.dll and the lake data are given at run time (see README, "Offline proof").
+       The Harmony integration test is glue\ (run on the game's Mono by run_mono_glue.py), not part of this project. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Optimize>true</Optimize>
+    <TieredPGO>true</TieredPGO>
+    <DefaultItemExcludes>$(DefaultItemExcludes);glue\**;data\**;results\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="NOLakeIndex">
+      <HintPath>..\bin\NOLakeIndex.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

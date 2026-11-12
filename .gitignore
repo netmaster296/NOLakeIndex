@@ -1,0 +1,19 @@
+# build outputs
+bin/
+obj/
+harness/bin/
+harness/obj/
+harness/glue/bin/
+harness/glue/obj/
+
+# harness inputs and outputs (regenerate them, see README "Offline proof")
+harness/data/
+harness/results/
+*.npz
+*.bin
+__pycache__/
+
+# editors
+.vs/
+.vscode/
+*.user
