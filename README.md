@@ -3,7 +3,7 @@
 A small BepInEx 5 plugin for Nuclear Option (built against 0.34.6) that makes NOCustomMaps' lake lookup fast
 without changing any answer.
 
-Version 1.0.0. GUID `com.jack.nolakeindex`. GPL-3.0-or-later, copyright netmaster296 (see LICENSE).
+Version 1.0.0. GUID `com.jack.nolakeindex`. Licensed under `PR-SCL v1.0` (Project Redemption Strong-Copyleft License, Anti-Capture Edition), copyright netmaster296 (see `LICENSE`).
 
 ## What it fixes, and why
 
